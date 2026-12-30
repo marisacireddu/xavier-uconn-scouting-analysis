@@ -35,6 +35,19 @@ This independent sports analytics project uses player and team statistics to dev
 * Limit open perimeter shots from UConn’s main threats.
 * Capitalize on Xavier’s ability to force turnovers.
 
+### Data Sources
+
+Data was obtained from SportsDataverse's publicly
+available women's college basketball datasets,
+originally sourced from ESPN.
+
+- [SportsDataverse Data Repository](https://github.com/sportsdataverse/sportsdataverse-data)
+- [Player Season Statistics](https://github.com/sportsdataverse/sportsdataverse-data/releases/tag/espn_womens_college_basketball_player_season_stats)
+
+Raw datasets are not redistributed in this repository.
+They can be downloaded directly from the original source.
+All analysis and interpretations are my own.
+
 ### Full Analysis
 
 Xavier vs. UConn Scouting Notebook
